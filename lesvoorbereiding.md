@@ -158,7 +158,9 @@ kolom *Afdeling*: alleen *Magazijn*. (Het filter op *Vertrek* blijft staan.)
 **Wat (niet) telt** (`_afspraken/verbeteren.md`): de namen en de bedrijven tellen als ze herkenbaar juist zijn (een tikfout
 in een naam is geen fout, een verkeerde persoon wel). Hoofdletters, de opmaak van de tabel en de volgorde van de namen tellen
 niet. Bij vraag 8 telt elke juiste reden (veiligheid bij brand of evacuatie, weten wie er buiten moet zijn, de bezoekers
-kennen de weg niet), niet de zinsbouw. De exitvraag telt alleen als ingevuld.
+kennen de weg niet), niet de zinsbouw. De exitvraag krijgt 1 punt als ze juist is. Het codewoord geeft geen punten: leeg of
+fout is −2 (`_afspraken/evaluatie-en-privacy.md`; hoofdsessie, 01-12-2026: eerst stond hier 2 punten voor codewoord en
+exitvraag, dat was dubbel).
 
 ## 15–17. Korte klassikale instructie en demonstratie (Ik doe → Jullie doen)
 
@@ -215,10 +217,10 @@ Op 20 punten, beoordeeld op het werkdocument en het rekenblad (formatief in de z
 | Deel 1: vraag 2 en 3 juist (vraag 1 is het voorbeeld) | 3 |
 | Deel 2: het filter op *Vertrek* staat in het rekenblad en toont alleen de lege cellen | 4 |
 | Deel 2: vraag 4, het aantal bezoekers dat nog binnen is (7) | 2 |
-| Deel 2: de lijst voor Sara: de 7 bezoekers met bedrijf en afdeling (± 0,5 per juiste rij, afgerond naar boven) | 4 |
+| Deel 2: de lijst voor Sara: de 7 bezoekers met bedrijf en afdeling (−1 per ontbrekende of foute bezoeker, minimum 0) | 5 |
 | Deel 3: vraag 7, de 3 bezoekers in het magazijn | 3 |
 | Deel 3: vraag 8, een juiste reden | 2 |
-| Laatste deel: codewoord en exitvraag ingevuld | 2 |
+| Laatste deel: de exitvraag juist (alle rijen weer zichtbaar: het filter verwijderen of alles aanvinken) | 1 |
 | **Totaal** | **20** |
 
 Vraag 2 = 2 punten (naam en bedrijf), vraag 3 = 1 punt.

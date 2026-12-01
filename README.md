@@ -124,10 +124,10 @@ Het ingevulde werkdocument staat in `werkdocument/sleutel/` (niet op GitHub; pri
 - **Deel 1 (3 punten):** vraag 2 = **Wim Goossens, Brandblussers Goossens** (naam 1, bedrijf 1; rij 5 van het rekenblad, de eerste rij met *Tom Peeters* in *Komt voor*); vraag 3 = **22** (1). Niet: 23 (de koprij meegeteld).
 - **Deel 2, het filter (4 punten):** in het ingeleverde rekenblad staat een filter op *Vertrek* dat alleen de lege cellen toont (zie je het filter niet, dan 0; rijen met de hand gewist = 0).
 - **Deel 2, vraag 4 (2 punten):** **7**.
-- **Deel 2, vraag 5 (4 punten, ± 0,5 per juiste rij, afgerond naar boven):** de 7 bezoekers die nog binnen zijn, met bedrijf en afdeling: Sofie Lemmens (Vervoer Lemmens, Magazijn), Peter Willaert (Kantoorinrichting Willaert, Kantoor), Luc Mertens (Heftrucks Mertens, Magazijn), Dries Wouters (Catering De Smaak, Kantine), Karen Hendrickx (IT-Service Claeys, Kantoor), Yves Michiels (Etiketten Vanhoutte, Magazijn), Lien Baert (Elektro Pauwels, Winkel).
+- **Deel 2, vraag 5 (5 punten, −1 per ontbrekende of foute bezoeker, minimum 0):** de 7 bezoekers die nog binnen zijn, met bedrijf en afdeling: Sofie Lemmens (Vervoer Lemmens, Magazijn), Peter Willaert (Kantoorinrichting Willaert, Kantoor), Luc Mertens (Heftrucks Mertens, Magazijn), Dries Wouters (Catering De Smaak, Kantine), Karen Hendrickx (IT-Service Claeys, Kantoor), Yves Michiels (Etiketten Vanhoutte, Magazijn), Lien Baert (Elektro Pauwels, Winkel).
 - **Deel 3, vraag 7 (3 punten):** **Sofie Lemmens, Luc Mertens, Yves Michiels** (1 per bezoeker).
 - **Deel 3, vraag 8 (2 punten):** een juiste reden (veiligheid bij brand of evacuatie, weten wie er buiten moet zijn, de bezoekers kennen de weg niet).
-- **Laatste deel (2 punten):** codewoord en exitvraag ingevuld (de exitvraag telt alleen als ingevuld; juist = het filter verwijderen of alles weer aanvinken).
+- **Laatste deel (1 punt):** de exitvraag juist (het filter verwijderen of alles weer aanvinken). Het codewoord geeft geen punten: leeg of fout = −2 (`_afspraken/evaluatie-en-privacy.md`).
 
 Wat niet telt: een tikfout in een naam, hoofdletters, de opmaak van de tabel, de volgorde van de namen, de zinsbouw. Aftrek volgens `_afspraken/evaluatie-en-privacy.md`.
 

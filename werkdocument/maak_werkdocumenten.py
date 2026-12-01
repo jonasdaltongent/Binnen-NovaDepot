@@ -94,15 +94,15 @@ def rekenblad():
     wb.save(REKENBLAD)
 
 
-# De criteria van lesvoorbereiding § 22 (samen 20): 3 · 4 · 2 · 4 · 3 · 2 · 2
+# De criteria van lesvoorbereiding § 22 (samen 20): 3 · 4 · 2 · 5 · 3 · 2 · 1
 CRITERIA = [
     ("Deel 1: vraag 2 (naam en bedrijf) en vraag 3 (het aantal bezoekers) zijn juist.", 3),
     ("Deel 2: in je rekenblad staat een filter op Vertrek dat alleen de lege cellen toont.", 4),
     ("Deel 2: vraag 4 zegt hoeveel bezoekers er nog binnen zijn.", 2),
-    ("Deel 2: in de lijst voor Sara staan de bezoekers die nog binnen zijn, met bedrijf en afdeling.", 4),
+    ("Deel 2: in de lijst voor Sara staan de bezoekers die nog binnen zijn, met bedrijf en afdeling.", 5),
     ("Deel 3: vraag 7 geeft de namen van de bezoekers die nog in het magazijn zijn.", 3),
     ("Deel 3: vraag 8 geeft een juiste reden.", 2),
-    ("Laatste deel: het codewoord en de exitvraag zijn ingevuld.", 2),
+    ("Laatste deel: de exitvraag is juist.", 1),
 ]
 
 
@@ -184,7 +184,7 @@ ANTWOORDEN = [
     "22" + TELT_NIET + "23 (de koprij meegeteld): zie Typische fouten.",
     # Deel 2, vraag 4 (2 punten)
     "7",
-    # Deel 2, vraag 5 (4 punten: ± 0,5 per juiste rij, afgerond naar boven)
+    # Deel 2, vraag 5 (5 punten: −1 per ontbrekende of foute bezoeker, minimum 0)
 ]
 for naam, bedrijf, afdeling in SARA:
     ANTWOORDEN += [naam, bedrijf, afdeling]
@@ -200,7 +200,7 @@ ANTWOORDEN += [
     "VERZAMELPLAATS",
     # controletabel, kolom Klopt?
     *["x"] * len(CRITERIA),
-    # exitvraag (telt alleen als ingevuld)
+    # exitvraag (1 punt)
     "Het filter verwijderen (Gegevens › Filter verwijderen), of in het filtermenu alles aanvinken."
     + TELT_NIET + "de zinsbouw; elk antwoord dat zegt dat alle rijen weer zichtbaar worden.",
     # Extra (telt niet mee)
