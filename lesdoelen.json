@@ -1,0 +1,24 @@
+{
+  "lesid": "novadepot-binnen",
+  "lesnr": "18",
+  "titel": "Onthaal 1 - Wie is er nu binnen? (de bezoekerslijst in een rekenblad filteren)",
+  "week": 13,
+  "schooljaar": "2026-2027",
+  "datum": "2026-12-01",
+  "_opmerking_datum": "Uur 1 van W13: 4ORLOb di 1 dec (8ste uur, 14.35-15.25), 3ORLO di 1 dec (9de uur, 15.25-16.15), 4ORLOa wo 2 dec (4de uur, 11.15-12.05).",
+  "klasgroepen": [
+    "ORLO"
+  ],
+  "_opmerking_klasgroepen": "De klasgroepcode moet 'ORLO' zijn: daarmee telt het blad 'ORLO' de regels op. De echte klasnamen staan hieronder.",
+  "klasnaam": "3ORLO, 4ORLOa, 4ORLOb",
+  "finaliteit": "arbeidsmarktgerichte finaliteit",
+  "lesduur_minuten": 50,
+  "evaluatie": "formatief",
+  "deadline": "2026-12-04T20:00",
+  "bron": "https://github.com/jonasdaltongent/Binnen-NovaDepot",
+  "doelen": [
+    {"code": "BK2_02.11.02", "rol": "kern"},
+    {"code": "BV2_04.03", "rol": "kern"},
+    {"code": "BK2_02.05.03", "rol": "voorbereidend"}
+  ]
+}

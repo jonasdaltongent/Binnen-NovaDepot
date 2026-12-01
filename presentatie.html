@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wie is er nu binnen? · dia's · NovaDepot</title>
+  <link rel="icon" href="assets/novadepot-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/slides.css">
+  <style>
+    .klok { font-size: 22px; color: #4D5573; }
+    .compact .two { flex: 0 0 auto; }
+    .compact .panel p { margin-bottom: 10px; }
+    .compact .panel p:last-child { margin-bottom: 0; }
+    .steps1 { margin: 0; padding-left: 1.2em; }
+    .steps1 li { font-size: 27px; margin-bottom: 10px; }
+    .steps1 li:last-child { margin-bottom: 0; }
+    .compact .steps1 li { font-size: 24px; margin-bottom: 5px; }
+    .qhead { font-size: 26px; font-weight: 700; margin: 0 0 6px; line-height: 1.3; }
+    .qcol .opt { font-size: 24px; padding: 7px 16px; }
+    .slide[data-answer] .answer { margin-top: 10px; padding: 10px 16px; font-size: 23px; }
+    /* dia 3: het bericht van Sara en het werkdocument als skelet */
+    .sara { background: #FFFDF3; border: 2px solid #E3D9A8; border-left: 8px solid #E0B94A; border-radius: 12px; padding: 14px 20px; font-size: 24px; line-height: 1.3; }
+    .sara b { color: var(--navy-deep); display: block; margin-bottom: 8px; font-size: 22px; }
+    .sara p { margin: 0 0 8px; }
+    .sara p:last-child { margin-bottom: 0; }
+    .bouw { background: #fff; border: 2px solid #A7B1DE; border-radius: 12px; overflow: hidden; font-family: Arial, Helvetica, sans-serif; box-shadow: 0 8px 24px rgba(29,35,64,.14); }
+    .bouw .bk { background: #E4E8F6; color: var(--navy-deep); font-weight: 700; font-size: 24px; padding: 10px 18px; }
+    .bouw .br { display: grid; grid-template-columns: 300px 1fr; gap: 16px; align-items: center; padding: 14px 18px; border-bottom: 2px dashed #D5DAEE; }
+    .bouw .br:last-child { border-bottom: 0; }
+    .bouw .bn { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 23px; color: var(--navy-deep); line-height: 1.2; }
+    .bouw .bn b { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 21px; }
+    .bouw .bb i { display: block; height: 11px; border-radius: 6px; background: #D5DAEE; margin: 8px 0; }
+    .bouw .bb i.kort { width: 45%; } .bouw .bb i.mid { width: 72%; }
+    .kijk { font-size: 22px; color: #4D5573; margin: 10px 0 0; }
+    /* dia 4: de demo. Een tekening van het rekenblad en van het filtermenu, links; de stappen rechts. */
+    .demo { display: grid; grid-template-columns: 600px 1fr; gap: 36px; align-items: start; margin-top: 6px; }
+    .wijs { box-shadow: 0 0 0 3px #fff, 0 0 0 7px #C5221F; position: relative; }
+    .rbd { background: #fff; border: 1px solid #DADCE0; border-radius: 12px; box-shadow: 0 4px 16px rgba(60,64,67,.28); padding: 12px; font-family: "Segoe UI", Arial, sans-serif; color: #1F1F1F; }
+    .rbd table { border-collapse: collapse; width: 100%; font-size: 19px; }
+    .rbd th, .rbd td { border: 1px solid #E1E3E6; padding: 4px 8px; text-align: left; white-space: nowrap; font-weight: 400; }
+    .rbd thead th { background: #F1F3F4; color: #5F6368; text-align: center; font-size: 17px; }
+    .rbd td.n { background: #F1F3F4; color: #5F6368; text-align: center; font-size: 17px; }
+    .rbd tr.kop td:not(.n) { background: #3C51A0; color: #fff; font-weight: 700; }
+    .rbd td.leeg { background: #FFF8E1; }
+    .rbd .wc { box-shadow: inset 0 0 0 3px #C5221F; }
+    .fi { display: inline-block; vertical-align: middle; width: 18px; height: 18px; margin-left: 6px; background: #fff; border-radius: 3px; clip-path: polygon(0 10%, 100% 10%, 62% 52%, 62% 92%, 38% 78%, 38% 52%); }
+    .fmd { margin-top: 12px; background: #fff; border: 1px solid #DADCE0; border-radius: 10px; box-shadow: 0 2px 10px rgba(60,64,67,.3); width: 340px; padding: 8px 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 21px; color: #1F1F1F; }
+    .fmd div { padding: 4px 16px; }
+    .fmd .fk { font-weight: 700; color: #5F6368; font-size: 19px; }
+    .fmd .fl { display: flex; gap: 18px; color: #1A73E8; }
+    .fmd .v::before { content: "\2610"; margin-right: 10px; color: #5F6368; }
+    .fmd .v.aan::before { content: "\2611"; color: #1A73E8; }
+    .demo .steps1 li { font-size: 27px; margin-bottom: 12px; }
+    .demo .zo { font-size: 22px; color: #4D5573; margin: 4px 0 0; }
+    .ui { font-weight: 700; color: var(--navy-deep); background: var(--peri-soft); padding: 0 8px; border-radius: 6px; white-space: nowrap; }
+    code { font-family: Consolas, "Courier New", monospace; background: var(--peri-soft); padding: 0 6px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+<div class="hud"><span id="counter"></span> · <kbd>→</kbd> verder · <kbd>F</kbd> volledig scherm · <kbd>N</kbd> notities</div>
+<div class="deck"><div class="stage">
+
+<!-- 1 · vaste startdia -->
+<section class="slide start">
+  <div class="start-kop">
+    <div>
+      <p class="kicker">Toegepaste Informatica · les 18</p>
+      <h1>Wie is er nu binnen?</h1>
+    </div>
+    <span class="start-zo">Zo start je</span>
+  </div>
+  <ol class="startroute">
+    <li><div class="sr-beeld"><div class="pc-scherm"><span class="pc-avatar"></span><span class="pc-veld">••••••</span></div><div class="pc-voet"></div></div><span class="sr-tekst">Meld je aan op de computer.</span></li>
+    <li><div class="sr-beeld"><span class="url-balk"><img class="logo" src="assets/logos/classroom.svg" alt="">classroom.google.com</span><span class="url-knop">Inloggen</span></div><span class="sr-tekst">Ga in Chrome naar Classroom. Klik op <span class="knop">Inloggen</span>.</span></li>
+    <li><div class="sr-beeld"><span class="login-veld">…<b>@dalton.gent</b></span><span class="login-veld">••••••••</span></div><span class="sr-tekst">Log in met je schoolaccount.</span></li>
+    <li><div class="sr-beeld"><div class="lesgroep"><span class="lesgroep-kop">… 2027 - Informatica</span></div></div><span class="sr-tekst">Klik op je klas: 3ORLO, 4ORLOa of 4ORLOb.</span></li>
+    <li><div class="sr-beeld"><div class="tabs"><span class="tab-grijs"></span><span class="tab-aan">Schoolwerk</span><span class="tab-grijs"></span></div></div><span class="sr-tekst">Klik op <span class="knop">Schoolwerk</span>.</span></li>
+    <li><div class="sr-beeld"><span class="opdr-rij"><span class="opdr-ic"></span>Onthaal 1 — Wie is er nu binnen?</span><span class="opdr-link">Instructies bekijken</span></div><span class="sr-tekst">Klik op de opdracht › <span class="knop">Instructies bekijken</span>.</span></li>
+    <li><div class="sr-beeld"><span class="bijl-chip aan"><img class="logo" src="assets/logos/lespagina.webp" alt="">Lespagina · Les 18</span></div><span class="sr-tekst">Klik op de lespagina.</span></li>
+    <li class="klaar">Klaar? Laat de lespagina open en kijk naar het bord.</li>
+  </ol>
+  <template class="note">
+    <p><strong>Instructie, 0–1'. De vaste startdia</strong> (elke les dezelfde). Laat ze op het bord staan terwijl de leerlingen aanmelden.</p>
+    <p>Het <strong>wachtwoord van de computers</strong> staat niet op de dia: de dia's staan openbaar online. Zeg het, of schrijf het op het bord.</p>
+    <p>Ga verder zodra de meesten de lespagina open hebben.</p>
+  </template>
+</section>
+
+<!-- 2 · lesstart -->
+<section class="slide met-mascotte" data-answer>
+  <img class="mascotte" src="assets/mascotte/dalton_denken.webp" alt="" width="240" height="240">
+  <p class="kicker">Lesstart · 3 minuten</p>
+  <h2>Een brandoefening</h2>
+  <div class="qcol">
+    <p class="qhead">Bij een brandoefening telt de leerkracht de klas met de klaslijst. Een bezoeker die vandaag op school is: op welke lijst staat die?</p>
+    <div class="opts">
+      <div class="opt"><span class="n">1</span>Op de klaslijst</div>
+      <div class="opt right"><span class="n">2</span>Op de lijst van het onthaal</div>
+      <div class="opt"><span class="n">3</span>Op geen enkele lijst</div>
+    </div>
+  </div>
+  <p class="answer">Het onthaal houdt die lijst bij. Bij NovaDepot registreren bezoekers zich op een tablet met een formulier. De antwoorden komen vanzelf in een rekenblad. Dat rekenblad gebruik je vandaag.</p>
+  <template class="note">
+    <p><strong>Lesstart (3'), een herkenbare situatie.</strong> Vraag eerst: <em>"Bij een brandoefening op school: hoe weet de directie of iedereen buiten is?"</em> (de leerkracht telt met de klaslijst). Dan de vraag op de dia, met vingers (1, 2 of 3); druk daarna op → voor het antwoord. Juist: <strong>2</strong>.</p>
+    <p>Zeg in één zin: het onthaal laat bezoekers registreren met een formulier op een tablet, en de antwoorden komen vanzelf in dit rekenblad (fictief, door ons gemaakt: de leerlingen maken het formulier zelf niet). En in één zin: zo'n lijst is alleen voor het onthaal en de preventiedienst. Niet uitwerken: geen doel van vandaag.</p>
+    <p>Gaat het te traag, ga dan na het antwoord meteen door: de instructie is maar 10 minuten.</p>
+  </template>
+</section>
+
+<!-- 3 · lesdoel en eindproduct -->
+<section class="slide compact">
+  <p class="kicker">Ik doe · dit maak je vandaag · kijk naar de vraag van Sara</p>
+  <h2 style="margin-bottom:10px">Een lijst voor Sara</h2>
+  <div class="two" style="grid-template-columns: 1fr 1.15fr; gap: 28px; align-items: start">
+    <div class="sara"><b>Een bericht van Sara Claes, preventiedienst</b>
+      <p>Het brandalarm gaat om 14.40 uur. Iedereen gaat naar de verzamelplaats.</p>
+      <p style="font-weight:700;font-size:26px">Wie is er nog binnen? Ik heb de lijst nodig.</p>
+    </div>
+    <div class="bouw" role="img" aria-label="Tekening van het werkdocument in drie delen: 1 het rekenblad lezen, 2 de lijst voor Sara, 3 alleen het magazijn.">
+      <div class="bk">ON1_Wie-is-er-binnen</div>
+      <div class="br"><span class="bn"><b>1</b> Het rekenblad lezen</span><span class="bb"><i></i><i class="kort"></i></span></div>
+      <div class="br"><span class="bn"><b>2</b> De lijst voor Sara</span><span class="bb"><i></i><i class="mid"></i></span></div>
+      <div class="br"><span class="bn"><b>3</b> Alleen het magazijn</span><span class="bb"><i class="mid"></i><i class="kort"></i></span></div>
+    </div>
+  </div>
+  <p class="kijk">Je filtert het rekenblad en schrijft de lijst in je werkdocument.</p>
+  <template class="note">
+    <p><strong>Ik doe, 1'. Lesdoel en eindproduct.</strong> Lees het bericht van Sara voor. <em>"Jullie werken aan het onthaal. Om 14.40 uur gaat het alarm. Sara wil weten wie er nog binnen is, want die bezoekers kennen de weg niet en moeten ook buiten geteld worden. Straks maken jullie die lijst, snel en zonder fouten."</em></p>
+    <p>De tekening is het skelet van je werkdocument: lees ze één keer hardop. Drie delen: het rekenblad lezen, de lijst voor Sara, en alleen het magazijn. De balkjes zijn plaatsen waar jullie zelf typen. Het werkdocument én het rekenblad zitten in de opdracht, bij <em>Jouw werk</em>.</p>
+  </template>
+</section>
+
+<!-- 4 · demo: het rekenblad en het filter -->
+<section class="slide compact">
+  <p class="kicker">Ik doe · demo · kijk naar het rode kader</p>
+  <h2 style="margin-bottom:6px">Een rij, een kolom, een filter</h2>
+  <div class="demo">
+    <div>
+      <div class="rbd" role="img" aria-label="Tekening van het rekenblad met de letters boven en de rijnummers links. De koprij heeft de kolommen Naam bezoeker, Afdeling, Aankomst en Vertrek; het filtericoon in de cel Vertrek staat in een rood kader. Onder het blad staat het filtermenu: bij Filteren op waarden is alleen (Leeg) aangevinkt.">
+        <table>
+          <thead><tr><th></th><th>B</th><th>E</th><th>F</th><th>G</th></tr></thead>
+          <tbody>
+            <tr class="kop"><td class="n">1</td><td>Naam bezoeker</td><td>Afdeling</td><td>Aankomst</td><td>Vertrek<span class="fi wijs"></span></td></tr>
+            <tr><td class="n">2</td><td>Dirk Maertens</td><td>Kantoor</td><td>08:05</td><td>09:15</td></tr>
+            <tr><td class="n">3</td><td>Koen Peeters</td><td>Magazijn</td><td>08:20</td><td class="wc">09:40</td></tr>
+          </tbody>
+        </table>
+        <div class="fmd"><div class="fk">Filteren op waarden</div><div class="fl"><span>Alles selecteren</span><span>Wissen</span></div><div class="v aan wijs">(Leeg)</div><div class="v">09:15</div><div class="v">09:40</div></div>
+      </div>
+    </div>
+    <div>
+      <ol class="steps1">
+        <li class="reveal-item">Open het rekenblad uit de opdracht. Wijs een rij, een kolom, een cel en de koprij aan.</li>
+        <li class="reveal-item">Klik in de koprij: <span class="ui">Gegevens</span> › <span class="ui">Een filter maken</span>.</li>
+        <li class="reveal-item">Filtericoon bij <em>Vertrek</em> › <span class="ui">Filteren op waarden</span> › <span class="ui">Wissen</span> › <span class="ui">(Leeg)</span> › <span class="ui">OK</span>.</li>
+        <li class="reveal-item">Alles weer zien: <span class="ui">Gegevens</span> › <span class="ui">Filter verwijderen</span>.</li>
+      </ol>
+      <p class="zo">Deel 1 en het tweede filter (Afdeling) doe je zelf.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p><strong>Ik doe, 5'. Demo in het rekenblad op het bord, hardop denkend.</strong> Alleen wat nieuw is. Open het rekenblad vanuit de opdracht, zoals zij straks. Wijs aan: <em>"Een rij loopt van links naar rechts, met een nummer. Een kolom van boven naar onder, met een letter. Eén vakje is een cel: G3 is kolom G, rij 3. De eerste rij is de koprij: die zegt wat in elke kolom staat."</em> <strong>Niet</strong> deel 1 voordoen: de eerste vraag is al ingevuld in het werkdocument.</p>
+    <p>Druk vier keer op → en doe elke stap echt. (1) Rij, kolom, cel, koprij. (2) Klik in de koprij › <strong>Gegevens</strong> › <strong>Een filter maken</strong>: in elke cel van de koprij komt een filtericoon. (3) Filtericoon bij <em>Vertrek</em> › <strong>Filteren op waarden</strong> › <strong>Wissen</strong> › <strong>(Leeg)</strong> aanvinken › <strong>OK</strong>. Hardop: <em>"Ik klik eerst op Wissen, anders moet ik al die uren één voor één uitvinken."</em> Toon dat de rijnummers verspringen: er zit een filter op. (4) Toon hoe je weer alles ziet: <strong>Gegevens</strong> › <strong>Filter verwijderen</strong>; zet daarna het filter opnieuw. Zeg erbij: <em>"Er wordt niets gewist: het filter verbergt alleen."</em></p>
+    <p><strong>Nakijken in lokaal 18:</strong> heten <em>Wissen</em>, <em>Alles selecteren</em> en <em>(Leeg)</em> zo in het filtermenu van Spreadsheets? De lespagina volgt de knopnamen van de Google-help (Gegevens › Een filter maken, Filteren op waarden, Filter verwijderen).</p>
+  </template>
+</section>
+
+<!-- 5 · controle -->
+<section class="slide" data-answer>
+  <p class="kicker">Controle · iedereen antwoordt</p>
+  <h2>Wissen en meteen OK</h2>
+  <div class="qcol">
+    <p class="qhead">Ik klik op Wissen en meteen op OK, zonder iets aan te vinken. Wat zie ik?</p>
+    <div class="opts">
+      <div class="opt"><span class="n">1</span>Alleen wie nog binnen is</div>
+      <div class="opt right"><span class="n">2</span>Geen enkele bezoeker meer</div>
+      <div class="opt"><span class="n">3</span>Alle bezoekers</div>
+    </div>
+  </div>
+  <p class="answer">Wissen haalt alle vinkjes weg. Zonder vinkje toont het filter niets. Vink dus <em>(Leeg)</em> aan voor je op OK klikt.</p>
+  <template class="note">
+    <p><strong>Controle (2'). Iedereen antwoordt tegelijk</strong> met 1, 2 of 3 vingers; druk daarna op → voor het antwoord. Juist: <strong>2</strong>. Onthoud wie 1 of 3 toont: zij blijven bij het begin van de keuzewerktijd even bij jou. Vraag: <em>"Wat doet Wissen met de vinkjes?"</em></p>
+  </template>
+</section>
+
+<!-- 6 · zo werk je verder -->
+<section class="slide compact met-mascotte">
+  <img class="mascotte" src="assets/mascotte/dalton_laptop.webp" alt="" width="240" height="240">
+  <p class="kicker">Keuzewerktijd · <span class="eindtijd">40 minuten</span></p>
+  <h2>Zo werk je verder</h2>
+  <div class="two" style="grid-template-columns: 1.6fr 1fr">
+    <div>
+      <ol class="steps1 kloklijst" data-lesmomenten="2026-12-01/14.35/15.25/4ORLOb/8;2026-12-01/15.25/16.15/3ORLO/9;2026-12-02/11.15/12.05/4ORLOa/4" data-beltijden="8.25-9.15 9.15-10.05 10.25-11.15 11.15-12.05 12.05-12.55 13.45-14.35 14.35-15.25 15.25-16.15 16.15-17.05">
+        <li data-min="3" data-samen>Stap 1 samen: het rekenblad openen <span class="klok tijd">samen &#10003;</span></li>
+        <li data-min="6">Het rekenblad lezen <span class="klok tijd">6'</span></li>
+        <li data-min="14">Wie is er nog binnen? <span class="klok tijd">14'</span></li>
+        <li data-min="10">Wie is er nog in het magazijn? <span class="klok tijd">10'</span></li>
+        <li data-min="7">Inleveren <span class="klok tijd">7'</span></li>
+      </ol>
+    </div>
+    <div class="panel navy">
+      <p style="font-size:24px"><strong>Vast?</strong><br>1. Het blauwe kader in de stap, of <em>Toon stapjes</em><br>2. Je buur<br>3. Ik</p>
+    </div>
+  </div>
+  <p class="klok" style="margin-top:14px;font-size:24px">
+    <strong>Alles staat in de opdracht in <span class="met-logo"><img class="logo" src="assets/logos/classroom.svg" alt="">Google Classroom</span></strong> <em>Onthaal 1 — Wie is er nu binnen?</em>: de lespagina en, rechts onder <em>Jouw werk</em>, je werkdocument en je rekenblad.<br>Adres: jonasdaltongent.github.io/Binnen-NovaDepot/</p>
+  <template class="note">
+    <p><strong>Keuzewerktijd.</strong> Laat deze dia staan zolang ze werken. De kloktijden komen uit de planning; <strong>T</strong> rekent opnieuw vanaf nu.</p>
+    <p><strong>Stap 1 doen ze nu samen (3').</strong> Zeg: <em>"Open de lespagina en klik op stap 1. Open het rekenblad Bezoekers-NovaDepot onder Jouw werk. Steek je duim op als het rekenblad openstaat."</em> Wie op de vorige dia 1 of 3 koos, blijft 3 tot 5 minuten bij jou; de rest gaat verder met deel 1.</p>
+    <p>Eerste rondgang (stap 1): staat Tom Peeters gelezen in de kolom <em>Komt voor</em> (niet bij <em>Naam bezoeker</em>)? Tellen ze de koprij niet mee? Tweede rondgang (stap 2): is er echt een filter gezet, en staat <em>(Leeg)</em> aangevinkt, in plaats van rijen met de hand te wissen? Derde rondgang (stap 3): staat het filter op <em>Vertrek</em> nog, naast dat op <em>Afdeling</em>?</p>
+    <p><strong>Laatste minuut:</strong> noem de exitvraag in het laatste deel van het werkdocument (<em>wat doe je als je alle bezoekers weer wil zien?</em>), en zeg mondeling dat wie niet klaar is, toch inlevert, of thuis afwerkt vóór vrijdag 4 december om 20.00 uur. Wie vraagt hoe hij inlevert: kijk eerst onder de drie vragen van de zelftest in stap 4. Het werkdocument én het rekenblad gaan samen mee. Wie vertrekt, logt uit of drukt op Windows + L.</p>
+  </template>
+</section>
+
+</div></div>
+<div class="notes" id="notes"></div>
+<script src="js/slides.js"></script>
+</body>
+</html>

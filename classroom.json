@@ -1,0 +1,33 @@
+{
+  "_uitleg": "Wordt gelezen door _tools/zet_opdracht_klaar.py (zie _tools/CLASSROOM-KOPPELING.md). Dit bestand staat openbaar op GitHub: zet hier nooit een e-mailadres of wachtwoord in. {deadline} vult het script zelf in; de deadline komt uit lesdoelen.json.",
+  "titel": "Onthaal 1 — Wie is er nu binnen?",
+  "onderwerp": "Digitale competenties",
+  "klassen": [
+    "3ORLO",
+    "4ORLOa",
+    "4ORLOb"
+  ],
+  "punten": 20,
+  "instructie": [
+    "1. Open de lespagina (link) en werk stap 1 tot 4 af.",
+    "2. Je antwoorden schrijf je in je werkdocument ON1_Wie-is-er-binnen.",
+    "3. Je filtert in je rekenblad Bezoekers-NovaDepot.",
+    "4. Klik op Inleveren, ten laatste {deadline}."
+  ],
+  "bijlagen": [
+    {
+      "soort": "link",
+      "url": "https://jonasdaltongent.github.io/Binnen-NovaDepot/"
+    },
+    {
+      "soort": "kopie",
+      "bestand": "werkdocument/ON1_Wie-is-er-binnen.docx",
+      "naam": "ON1_Wie-is-er-binnen"
+    },
+    {
+      "soort": "kopie",
+      "bestand": "werkdocument/Bezoekers-NovaDepot.xlsx",
+      "naam": "Bezoekers-NovaDepot"
+    }
+  ]
+}
