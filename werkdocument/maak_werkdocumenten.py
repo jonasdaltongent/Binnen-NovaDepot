@@ -141,7 +141,8 @@ def werkdocument():
                   "Typen mag, of kopiëren en plakken.")
     hs.tabel(doc, ["Naam bezoeker", "Bedrijf", "Afdeling"], [("", "", "")] * 7,
              [5.6, B - 5.6 - 3.4, 3.4], invul=(0, 1, 2), rijhoogte=0.9)
-    hs.vraag(doc, "6.  Laat het filter staan in je rekenblad. Jonas kijkt het na.")
+    v6 = hs.vraag(doc, "6.  Laat het filter staan in je rekenblad. Jonas kijkt het na.")
+    v6.paragraph_format.keep_with_next = False   # anders springt ze mee naar het blad van deel 3
 
     # ---- Deel 3: wie is er nog in het magazijn?
     hs.deel(doc, 3, "Wie is er nog in het magazijn?")
