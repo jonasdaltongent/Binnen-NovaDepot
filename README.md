@@ -94,7 +94,7 @@ opdracht met **Bijvoegen** › **Link** (de lespagina) en twee keer **Bijvoegen*
 | Een filter maken | **Gegevens** › **Een filter maken** (of rechtsklikken › **Een filter maken**) | [Docs 3540681](https://support.google.com/docs/answer/3540681?hl=nl), gelezen op 01-12-2026 |
 | Op een kolom filteren | het filtericoon in de cel › **Filteren op waarden** (vinkje weghalen) › **OK** | idem |
 | Het filter weg | **Gegevens** › **Filter verwijderen** | idem |
-| **Wissen**, **Alles selecteren**, **(Leeg)** in de lijst van **Filteren op waarden** | **nog na te kijken in Spreadsheets zelf**: de help noemt ze niet | `_vakinhoud/rekenblad.md`, *Nog na te kijken* 1 |
+| **Wissen**, **Alle N selecteren**, **(Leeg)** in de lijst van **Filteren op waarden** | boven de lijst de links **Alle N selecteren** (N = het aantal verschillende waarden: 16 bij *Vertrek*, 4 bij *Afdeling*) en **Wissen**; een lege cel heet **(Leeg)**; ernaast *N tonen* | nagelezen in Spreadsheets (Nederlands), hoofdsessie, 01-12-2026 |
 | Rijnummers bij een actief filter | op de pagina staat alleen dat ze **verspringen** (niet de kleur): kleur nog na te kijken | — |
 | Inleveren | **Inleveren** › venster **Je werk inleveren?** › **Inleveren** | `_afspraken/klikpaden.md` |
 
@@ -160,7 +160,7 @@ cd "/Volumes/Littlecisboy/Google drive/Toegepaste Informatica" && python3 _tools
 
 ## 8. Wat nog moet blijken in de klas
 
-- **De namen in het filtermenu:** heten **Wissen**, **Alles selecteren** en **(Leeg)** zo in Spreadsheets op de schoolaccounts? Nog niet nagelezen.
+- **De namen in het filtermenu:** nagelezen op 01-12-2026 (**Wissen**, **Alle N selecteren**, **(Leeg)**). Let op: een volledig lege rij breekt het bereik van het filter af; het rekenblad heeft er geen.
 - **De rijnummers bij een filter:** op de pagina staat dat ze verspringen; de kleur is niet beschreven.
 - **Het rekenblad als kopie per leerling:** opent het vlot vanuit de opdracht, en bewaart het filter bij **Inleveren**? Ziet de verbetertool het filter in de ingeleverde kopie?
 - **Tijd:** past deel 2 (filter, lijst met 7 rijen typen) in 14 minuten?
