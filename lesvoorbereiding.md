@@ -229,6 +229,11 @@ Vraag 2 = 2 punten (naam en bedrijf), vraag 3 = 1 punt.
 binnen); het filter niet gezet, maar de rijen met de hand gewist; *Wissen* zonder *(Leeg)*, waardoor er niets overblijft en
 de leerling "0" antwoordt.
 
+**Jonas' beslissingen bij het verbeteren** (met datum, zonder namen):
+
+- 12-12-2026 (het voorstel van de AI, door Jonas gekozen): vraag 7 noemt de drie bezoekers in het magazijn, maar ook
+  bezoekers die al vertrokken zijn (geen filter op *Vertrek*): 1 van 3, want de lijst zegt niet wie er nog binnen is.
+
 ## 23. Feedback
 
 Na de deadline verbetert de AI het werkdocument en het rekenblad (`_afspraken/verbeteren.md`); Jonas geeft het terug. Tijdens de les: de rondgang van de notities bij dia 6.
